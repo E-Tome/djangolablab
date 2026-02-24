@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block title %}{{ book.title }}{% endblock %}
+{% block content %}
+<h1>{{ book.title }}</h1>
+<p>Category: {{ book.category }}</p>
+<p>Year: {{ book.year }}</p>
+<p>Author: {{book.author }}</p>
+<p>Price: €{{ book.price }}</p>
+<p>Synopsis: {{book.synopsis }}</p>
+{% endblock %}
